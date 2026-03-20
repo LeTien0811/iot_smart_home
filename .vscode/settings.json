@@ -1,0 +1,12 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "clangd.path": "/home/leviettien/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/home/leviettien/Documents/CuoiKyIOT/IOT_device/smart_home/build"
+  ],
+  "idf.currentSetup": "/home/leviettien/.espressif/v5.5.3/esp-idf",
+  "idf.port": "/dev/ttyUSB0",
+  "idf.flashType": "UART"
+}
